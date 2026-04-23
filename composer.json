@@ -1,0 +1,45 @@
+{
+    "name": "ctrlwebinc/security-headers-checker",
+    "description": "A Laravel package to check HTTP security headers",
+    "keywords": ["laravel", "security", "http", "headers", "security-headers"],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Daniel Le Blanc",
+            "email": "daniel.leblanc@ctrlweb.ca"
+        }
+    ],
+    "require": {
+        "php": "^8.5",
+        "illuminate/console": "^12.0",
+        "illuminate/http": "^12.0",
+        "illuminate/support": "^12.0",
+        "illuminate/routing": "^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^10.0",
+        "phpunit/phpunit": "^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ctrlwebinc\\SecurityHeadersChecker\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Ctrlwebinc\\SecurityHeadersChecker\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Ctrlwebinc\\SecurityHeadersChecker\\Providers\\SecurityHeadersCheckerServiceProvider"
+            ],
+            "aliases": {
+                "SecurityHeadersChecker": "Ctrlwebinc\\SecurityHeadersChecker\\Facades\\SecurityHeadersChecker"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
